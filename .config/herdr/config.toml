@@ -3,6 +3,12 @@ onboarding = false
 [ui]
 status_indicators = "symbols"
 
+[keys]
+prefix = "cmd+."
+
 [theme]
 name = "gruvbox"
 auto_switch = false
+
+[ui.toast]
+delivery = "herdr"
